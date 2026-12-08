@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+
+# PDFs (books, papers)
+*.pdf
+
+# large or raw data
+data/raw/
+*.parquet
+*.zip
+
+# outputs you can regenerate
+figures/
+*.png
+
+# secrets / local config
+.env
+.vscode/

@@ -230,6 +230,7 @@ __marimo__/
 
 # large or raw data
 data/raw/
+datasets/
 *.parquet
 *.zip
 
